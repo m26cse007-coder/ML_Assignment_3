@@ -1,0 +1,8 @@
+{
+    "kernel": "rbf",
+    "C": 10.0,
+    "validation_accuracy": 0.6466,
+    "test_accuracy": 0.6243,
+    "test_examples": 10000,
+    "representation_dimension": 128
+}

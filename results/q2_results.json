@@ -1,0 +1,147 @@
+{
+  "seed": 26007,
+  "epochs": 10,
+  "batch_size": 256,
+  "spatial_shuffle": "One fixed permutation of 1024 positions, applied per channel",
+  "occlusion": "Central 12x12 neutral patch, normalized pixel value zero",
+  "models": {
+    "clean_mlp": {
+      "parameter_count": 2175050,
+      "best_epoch": 10,
+      "best_validation_accuracy": 0.5412,
+      "checkpoint": "checkpoints\\q2_clean_mlp_best.pth",
+      "test": {
+        "accuracy": 0.5378,
+        "mean_confidence": 0.6898577720478177,
+        "mean_confidence_correct": 0.7740004085012642,
+        "mean_confidence_incorrect": 0.591952298476499,
+        "class_accuracy": {
+          "0": 0.652,
+          "1": 0.685,
+          "2": 0.451,
+          "3": 0.411,
+          "4": 0.428,
+          "5": 0.408,
+          "6": 0.531,
+          "7": 0.612,
+          "8": 0.627,
+          "9": 0.573
+        },
+        "number_of_errors": 4622
+      },
+      "occluded_test": {
+        "accuracy": 0.4334,
+        "mean_confidence": 0.6105980944305658,
+        "mean_confidence_correct": 0.7034442140572512,
+        "mean_confidence_incorrect": 0.5395788423193667,
+        "class_accuracy": {
+          "0": 0.379,
+          "1": 0.431,
+          "2": 0.39,
+          "3": 0.438,
+          "4": 0.234,
+          "5": 0.346,
+          "6": 0.438,
+          "7": 0.461,
+          "8": 0.614,
+          "9": 0.603
+        },
+        "number_of_errors": 5666
+      }
+    },
+    "clean_cnn": {
+      "parameter_count": 2193226,
+      "best_epoch": 8,
+      "best_validation_accuracy": 0.7494,
+      "checkpoint": "checkpoints\\q2_clean_cnn_best.pth",
+      "test": {
+        "accuracy": 0.7442,
+        "mean_confidence": 0.8538337922438979,
+        "mean_confidence_correct": 0.9057856992716047,
+        "mean_confidence_incorrect": 0.7026898938466367,
+        "class_accuracy": {
+          "0": 0.779,
+          "1": 0.88,
+          "2": 0.658,
+          "3": 0.543,
+          "4": 0.744,
+          "5": 0.651,
+          "6": 0.748,
+          "7": 0.792,
+          "8": 0.863,
+          "9": 0.784
+        },
+        "number_of_errors": 2558
+      },
+      "occluded_test": {
+        "accuracy": 0.5872,
+        "mean_confidence": 0.7789457968190312,
+        "mean_confidence_correct": 0.8501788418491343,
+        "mean_confidence_incorrect": 0.6776181707490784,
+        "class_accuracy": {
+          "0": 0.5,
+          "1": 0.542,
+          "2": 0.685,
+          "3": 0.442,
+          "4": 0.57,
+          "5": 0.37,
+          "6": 0.649,
+          "7": 0.611,
+          "8": 0.686,
+          "9": 0.817
+        },
+        "number_of_errors": 4128
+      }
+    },
+    "shuffled_mlp": {
+      "parameter_count": 2175050,
+      "best_epoch": 10,
+      "best_validation_accuracy": 0.542,
+      "checkpoint": "checkpoints\\q2_shuffled_mlp_best.pth",
+      "test": {
+        "accuracy": 0.5392,
+        "mean_confidence": 0.6946820692181587,
+        "mean_confidence_correct": 0.7804608056183562,
+        "mean_confidence_incorrect": 0.5943090339165388,
+        "class_accuracy": {
+          "0": 0.63,
+          "1": 0.631,
+          "2": 0.401,
+          "3": 0.401,
+          "4": 0.476,
+          "5": 0.443,
+          "6": 0.543,
+          "7": 0.583,
+          "8": 0.673,
+          "9": 0.611
+        },
+        "number_of_errors": 4608
+      }
+    },
+    "shuffled_cnn": {
+      "parameter_count": 2193226,
+      "best_epoch": 8,
+      "best_validation_accuracy": 0.524,
+      "checkpoint": "checkpoints\\q2_shuffled_cnn_best.pth",
+      "test": {
+        "accuracy": 0.5135,
+        "mean_confidence": 0.5963997656926513,
+        "mean_confidence_correct": 0.6800709360472299,
+        "mean_confidence_incorrect": 0.5080849743728647,
+        "class_accuracy": {
+          "0": 0.481,
+          "1": 0.576,
+          "2": 0.467,
+          "3": 0.363,
+          "4": 0.42,
+          "5": 0.398,
+          "6": 0.577,
+          "7": 0.586,
+          "8": 0.713,
+          "9": 0.554
+        },
+        "number_of_errors": 4865
+      }
+    }
+  }
+}

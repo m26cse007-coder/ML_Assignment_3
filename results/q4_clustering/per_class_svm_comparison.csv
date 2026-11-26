@@ -1,0 +1,11 @@
+class,test_examples,svm_accuracy,dominant_cluster
+airplane,1000,0.69,7
+automobile,1000,0.742,0
+bird,1000,0.52,2
+cat,1000,0.439,5
+deer,1000,0.558,2
+dog,1000,0.547,5
+frog,1000,0.679,2
+horse,1000,0.624,1
+ship,1000,0.761,7
+truck,1000,0.683,1

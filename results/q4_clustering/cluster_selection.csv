@@ -1,0 +1,4 @@
+method,clusters,validation_silhouette,training_inertia
+MiniBatchKMeans,8,0.060578230768442154,4061983.75
+MiniBatchKMeans,10,0.05054289102554321,3851558.5
+MiniBatchKMeans,12,0.055452536791563034,3692071.75

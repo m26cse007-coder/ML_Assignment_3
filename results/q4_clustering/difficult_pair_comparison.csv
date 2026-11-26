@@ -1,0 +1,4 @@
+class_pair,examples,svm_pair_accuracy,pair_restricted_cluster_purity
+cat_vs_dog,2000,0.493,0.569
+automobile_vs_truck,2000,0.7125,0.5895
+airplane_vs_ship,2000,0.7255,0.544

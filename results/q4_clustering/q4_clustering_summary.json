@@ -1,0 +1,16 @@
+{
+    "method": "MiniBatchKMeans",
+    "selected_clusters": 8,
+    "selection_metric": "Validation silhouette score",
+    "test_labels_used_for_selection": false,
+    "test_labels_used_only_after_assignment": true,
+    "test_ari": 0.12493176986321562,
+    "test_nmi": 0.21170106160557123,
+    "test_homogeneity": 0.19920515694674137,
+    "test_completeness": 0.225869595031633,
+    "test_v_measure": 0.2117010616055712,
+    "test_hungarian_accuracy": 0.2905,
+    "test_cluster_purity": 0.3016,
+    "svm_test_accuracy": 0.6243,
+    "test_examples": 10000
+}

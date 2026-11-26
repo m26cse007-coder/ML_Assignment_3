@@ -1,0 +1,9 @@
+{
+    "representation": "Q2 frozen CNN final convolutional features with global average pooling",
+    "feature_dimension": 128,
+    "training_examples": 45000,
+    "validation_examples": 5000,
+    "test_examples": 10000,
+    "checkpoint": "checkpoints/q2_clean_cnn_best.pth",
+    "seed": 26007
+}

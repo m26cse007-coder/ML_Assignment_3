@@ -1,0 +1,18 @@
+{
+    "mlp_512_256": {
+        "parameters": 1707274,
+        "best_validation_epoch": 5,
+        "best_validation_accuracy": 0.5396,
+        "epoch10_validation_accuracy": 0.5164,
+        "epoch10_test_accuracy": 0.5235,
+        "epoch10_test_loss": 1.5350112590789795
+    },
+    "mlp_384_384": {
+        "parameters": 1331722,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.5382,
+        "epoch10_validation_accuracy": 0.5382,
+        "epoch10_test_accuracy": 0.5354,
+        "epoch10_test_loss": 1.518391827392578
+    }
+}

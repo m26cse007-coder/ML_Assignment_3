@@ -1,0 +1,18 @@
+{
+    "seed": 26007,
+    "train_size": 45000,
+    "validation_size": 5000,
+    "test_size": 10000,
+    "classes": [
+        "airplane",
+        "automobile",
+        "bird",
+        "cat",
+        "deer",
+        "dog",
+        "frog",
+        "horse",
+        "ship",
+        "truck"
+    ]
+}

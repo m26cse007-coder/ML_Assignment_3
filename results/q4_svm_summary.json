@@ -1,0 +1,23 @@
+{
+    "representation": "Frozen Q2 CNN features, global average pooled",
+    "feature_dimension": 128,
+    "training_sample_size": 10000,
+    "validation_size": 5000,
+    "C_values": [
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+    ],
+    "kernels": [
+        "linear",
+        "rbf",
+        "poly"
+    ],
+    "selection_metric": "Validation accuracy",
+    "selected_kernel": "rbf",
+    "selected_C": 10.0,
+    "selected_validation_accuracy": 0.6332,
+    "test_set_used_for_selection": false
+}
